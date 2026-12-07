@@ -44,4 +44,4 @@ Writing bad code since 2017.
 
 ![StPfeffer's Streak](https://streak-stats.demolab.com?user=StPfeffer&theme=gotham&hide_border=true&background=FFFFFF00)
 
-![StPfeffer's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=StPfeffer&show_icons=true&hide_border=true&layout=compact&bg_color=FFFFFF00&theme=gotham)
+![StPfeffer's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=StPfeffer&show_icons=true&hide_border=true&layout=compact&bg_color=FFFFFF00&theme=gotham)[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=StPfeffer&layout=donut&langs_count=5&disable_animations=true&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=StPfeffer&layout=donut&langs_count=5&disable_animations=true&theme=transparent)
