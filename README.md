@@ -43,5 +43,3 @@ Writing bad code since 2017.
 ## My Stats
 
 ![StPfeffer's Streak](https://streak-stats.demolab.com?user=StPfeffer&theme=gotham&hide_border=true&background=FFFFFF00)
-
-[![StOfeffer's Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=StPfeffer&layout=donut&langs_count=5&disable_animations=true&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=StPfeffer&layout=donut&langs_count=5&disable_animations=true&theme=transparent)
