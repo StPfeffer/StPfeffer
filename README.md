@@ -7,9 +7,9 @@
 ## About me
 
 - Mostly building **backends with Java and Spring**, following clean architecture.
-- Currently learning **[Rust](https://www.rust-lang.org/)**, one borrow checker error at a time.
+- Currently learning **[Rust](https://www.rust-lang.org/)**.
 - Into **observability**: OpenTelemetry and the Grafana stack.
--  Writing bad code since 2017, and slowly making it less bad.
+- Writing bad code since 2017, and slowly making it less bad.
 
 ## Tech stack
 
@@ -54,12 +54,19 @@
     </td>
   </tr>
   <tr>
+    <td><b>Messaging</b></td>
+    <td>
+      <a href="https://kafka.apache.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/white" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" title="Apache Kafka" width="36" height="36" /></picture></a>
+      <a href="https://www.rabbitmq.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="36" height="36" /></a>
+      <a href="https://aws.amazon.com/sqs/"><img src="https://icon.icepanel.io/AWS/svg/App-Integration/Simple-Queue-Service.svg" alt="Amazon SQS" title="Amazon SQS" width="36" height="36" /></a>
+      <a href="https://aws.amazon.com/sns/"><img src="https://icon.icepanel.io/AWS/svg/App-Integration/Simple-Notification-Service.svg" alt="Amazon SNS" title="Amazon SNS" width="36" height="36" /></a>
+    </td>
+  </tr>
+  <tr>
     <td><b>Cloud & DevOps</b></td>
     <td>
       <a href="https://aws.amazon.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" alt="AWS" title="AWS" width="36" height="36" /></a>
       <a href="https://aws.amazon.com/lambda/"><img src="https://icon.icepanel.io/AWS/svg/Compute/Lambda.svg" alt="AWS Lambda" title="AWS Lambda" width="36" height="36" /></a>
-      <a href="https://aws.amazon.com/sqs/"><img src="https://icon.icepanel.io/AWS/svg/App-Integration/Simple-Queue-Service.svg" alt="Amazon SQS" title="Amazon SQS" width="36" height="36" /></a>
-      <a href="https://aws.amazon.com/sns/"><img src="https://icon.icepanel.io/AWS/svg/App-Integration/Simple-Notification-Service.svg" alt="Amazon SNS" title="Amazon SNS" width="36" height="36" /></a>
       <a href="https://aws.amazon.com/s3/"><img src="https://icon.icepanel.io/AWS/svg/Storage/Simple-Storage-Service.svg" alt="Amazon S3" title="Amazon S3" width="36" height="36" /></a>
       <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
       <a href="https://kubernetes.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" /></a>
@@ -67,13 +74,14 @@
       <a href="https://github.com/features/actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36" /></a>
       <a href="https://azure.microsoft.com/products/devops"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" title="Azure DevOps" width="36" height="36" /></a>
       <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36" /></a>
-      <a href="https://www.jetbrains.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetbrains/jetbrains-original.svg" alt="JetBrains" title="JetBrains" width="36" height="36" /></a>
+      <a href="https://www.terraform.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="36" height="36" /></a>
     </td>
   </tr>
   <tr>
     <td><b>Auth & Secrets</b></td>
     <td>
       <a href="https://www.keycloak.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/keycloak/white" /><img src="https://cdn.simpleicons.org/keycloak" alt="Keycloak" title="Keycloak" width="36" height="36" /></picture></a>
+      <a href="https://www.vaultproject.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vault/vault-original.svg" /><img src="https://cdn.simpleicons.org/vault/black" alt="HashiCorp Vault" title="HashiCorp Vault" width="36" height="36" /></picture></a>
       <a href="https://openbao.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/openbao/white" /><img src="https://cdn.simpleicons.org/openbao" alt="OpenBao" title="OpenBao" width="36" height="36" /></picture></a>
     </td>
   </tr>
